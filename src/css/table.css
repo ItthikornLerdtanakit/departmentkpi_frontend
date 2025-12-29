@@ -1,0 +1,49 @@
+.tables {
+    width: 100%;
+    max-width: 100% !important;
+    border: 1px solid black;
+    border-radius: 5px; /* มุมมน */
+    border-collapse: collapse; /* ใช้ collapse ให้กรอบติดกัน */
+}
+
+/* เส้นรอบนอกของตาราง */
+.tables, .tables th, .tables td {
+    border: 1px solid #ccc; /* เส้นในตาราง (บางกว่า) */
+}
+/* เส้นหัวตาราง */
+.tables th {
+    background-color: #ffcb0b;
+    border: 2px solid #555; /* หัวข้อเข้มกว่าปกติ */
+    text-align: center;
+}
+
+.tables td, .tables th {
+    border-left: 2px solid #555;  
+    border-right: 2px solid #555;
+}
+
+.tables tbody {
+    border: 2px solid #555; /* กรอบเข้มรอบทั้งกลุ่ม */
+}
+
+.tbodytext {
+    font-size: 13px;
+}
+
+.checkicon {
+    font-size: 16px;
+}
+
+.titles {
+    font-size: 30px;
+    text-align: center;
+    font-weight: 500;
+}
+
+.headertext {
+    font-weight: 600;
+}
+
+tr.total > * {
+    background-color: #ffcb0b;
+}

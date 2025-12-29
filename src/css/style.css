@@ -1,0 +1,336 @@
+body {
+    background-color: #f9f9f9;
+}
+
+.midpoint {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ตั้งค่าหน้าจอให้สามารถแสดง Footer แบบเหมาะสม */
+.container-fluid {
+    display: flex;
+    min-height: 100vh;
+    flex-direction: column;
+}
+
+.navbars {
+    height: 60px;
+    background-color: #ffcb0b;
+}
+
+.dept-name-home {
+    display: -webkit-box;
+    -webkit-line-clamp: 1;      /* จำนวนบรรทัดสูงสุด */
+    line-clamp: 1; 
+    -webkit-box-orient: vertical; /* บอกว่าให้ตัดเป็นแนวตั้ง */
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: normal;          /* ต้องอนุญาตให้ตัดบรรทัด */
+}
+
+.logonokair {
+    height: 30px;
+}
+
+.logo {
+    width: 140px;
+    border-radius: 100px;
+    filter: drop-shadow(0 0 100px rgba(255, 203, 10, 0.8));
+}
+
+.inputtext:focus {
+    border: none !important;
+    box-shadow: inset 0 0px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* กำหนดรูปแบบของ Radio */
+.custom-radio {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+/* ซ่อน Radio Button ดั้งเดิม */
+.radio-input {
+    display: none;
+}
+
+/* กำหนดสไตล์สำหรับตัว radio ใหม่ */
+.checkmark {
+    width: 24px;
+    height: 24px;
+    background-color: #ddd;
+    border-radius: 25%;
+    display: inline-block;
+    position: relative;
+    margin-right: 8px;
+    transition: background-color 0.3s ease;
+}
+
+/* กำหนดสไตล์เมื่อตัวเลือกถูกเลือกแล้ว */
+.radio-input:checked + .checkmark {
+    background-color: #1d1b20;
+}
+
+.radio-input:checked + .checkmark::after {
+    content: '✓';
+    color: white;
+    font-size: 18px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.forgetpassword {
+    cursor: pointer;
+    color: #140084;
+}
+
+.btns {
+    width: 40%;
+    border-radius: 25px;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.titles {
+    font-size: 30px;
+    text-align: center;
+    font-weight: 500;
+}
+
+.titles .subtitle {
+    font-size: 19px;
+    font-weight: 400;
+    position: relative;
+    top: -8px;
+    /* ปรับเลขลบมาก = ขึ้นสูง */
+}
+
+.title_round {
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.title_round p {
+    border-bottom: 2px solid black;
+    padding-bottom: 5px;
+}
+
+.headers {
+    font-size: 20px;
+    font-weight: 500;
+    border-bottom: 2px solid black;
+    margin-left: 2px;
+    margin-right: 2px;
+}
+
+.headers p {
+    margin-bottom: 5px; /* เอาระยะขอบล่างออก */
+}
+
+.card {
+    width: 450px;
+    border: 2px solid black;
+    border-radius: 20px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    padding-top: 18px;
+    background-color: white;
+    margin-left: 10px;
+    margin-bottom: 15px;
+}
+
+.card_dept {
+    width: 100%;
+    border: 2px solid black;
+    border-radius: 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    background-color: white;
+    padding-top: unset;
+    margin: unset;
+}
+
+.card_add {
+    width: 750px;
+    border-radius: 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    padding-bottom: 10px;
+    background-color: white;
+    margin-left: 10px;
+    margin-bottom: 15px;
+}
+
+/* Horizontal Card */
+.h-card {
+    width: 100%;
+    border: 1px solid #edf2f7;
+    border-radius: 1rem;
+    box-shadow: 0 12px 36px rgba(2, 6, 23, .06);
+    overflow: hidden;
+    background: #fff;
+}
+
+.code-pill {
+    min-width: 92px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: .4rem .7rem;
+    border-radius: 999px;
+    background: #eef4ff;
+    color: #1d4ed8;
+    border: 1px solid #dbeafe;
+    font-weight: 700;
+    letter-spacing: .03em;
+}
+
+.dept-name {
+    font-weight: 700;
+    letter-spacing: .02em;
+    font-size: 1.05rem;
+}
+
+.muted {
+    color: #6b7280;
+    font-size: .9rem;
+}
+
+.rating-chip {
+    display: inline-block;
+    padding: .38rem .7rem;
+    border-radius: 999px;
+    background: #f1f5f9;
+    border: 1px solid #e5e7eb;
+    color: #0f172a;
+    font-weight: 700;
+    letter-spacing: .04em;
+}
+
+.custom-loading-popup {
+    height: 250px;
+    max-height: 80%;
+}
+
+.kpi-container {
+    background: white;
+    border-radius: 15px;
+    padding: 15px;
+    border: 2px solid black;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.performance-input {
+    border: 1px solid #dee2e6;
+    border-radius: 5px;
+    padding: 8px 12px;
+    text-align: center;
+    min-width: 80px;
+}
+
+.kpi-row {
+    border-bottom: 1px solid #e9ecef;
+    padding: 20px 0;
+}
+
+.kpi-row:last-child {
+    border-bottom: none;
+}
+
+.weight-badge {
+    background-color: #f8f9fa;
+    border: 1px solid #dee2e6;
+    padding: 8px 16px;
+    border-radius: 5px;
+}
+
+.total-row {
+    background-color: #f8f9fa;
+    font-weight: 600;
+    border-radius: 8px;
+    padding: 15px;
+}
+
+.header {
+    background-color: white;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    top: 0;
+    z-index: 100;
+}
+
+.header-content {
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.tab-nav {
+    display: flex;
+    gap: 0;
+    border-bottom: 2px solid #e5e7eb;
+}
+
+.tab-button {
+    padding: 18px 32px;
+    background: none;
+    border: none;
+    font-size: 16px;
+    font-weight: 600;
+    color: #6b7280;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    border-bottom: 3px solid transparent;
+}
+
+.tab-button:hover {
+    color: #374151;
+    background: #f9fafb;
+}
+
+.tab-button.active {
+    color: #ffcb0b;
+    border-bottom-color: #ffcb0b;
+}
+
+
+@media screen and (max-width: 768px) {
+    .dept-name-home {
+        -webkit-line-clamp: 2;      /* จำนวนบรรทัดสูงสุด */
+        line-clamp: 2; 
+    }
+    .btn_home {
+        width: 100%;
+    }
+
+    .container {
+        justify-content: center !important;
+    }
+    
+    .card_add {
+        margin-right: 10px;
+        width: 95vw;
+    }
+
+    .textnotfound {
+        font-size: 22px;
+    }
+
+    .h-card .right-stack {
+        width: 100%;
+    }
+
+    .btn-eval {
+        width: 100%;
+    }
+}
+
+@media screen and (max-width: 400px) {
+    .cardtext {
+        font-size: 13px;
+    }
+
+}
